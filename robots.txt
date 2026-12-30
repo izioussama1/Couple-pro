@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /dev/
+Disallow: /qa/
+
+Sitemap: https://izioussama1.github.io/Couple-prod/sitemap-index.xml
